@@ -1,0 +1,75 @@
+@import './tokens.css';
+@import './patterns.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+    overflow-x: clip;
+  }
+
+  body {
+    @apply bg-surface-primary text-text-primary font-sans text-base antialiased transition-colors duration-200;
+    overflow-x: clip;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    @apply font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-text-primary;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .heading-display {
+    @apply font-display font-extrabold tracking-tight text-text-primary;
+    font-size: clamp(2rem, 1.35rem + 2.2vw, 3.25rem);
+    line-height: 1.1;
+  }
+
+  .heading-section {
+    @apply font-display font-bold tracking-tight text-text-primary;
+    font-size: clamp(1.625rem, 1.25rem + 1.4vw, 2.375rem);
+    line-height: 1.18;
+  }
+
+  .text-eyebrow {
+    @apply font-sans text-[13px] font-semibold uppercase tracking-[0.14em] text-brand-500;
+  }
+
+  .text-lead {
+    @apply text-base leading-relaxed text-text-secondary sm:text-lg;
+  }
+}
+
+@layer utilities {
+  .container-enterprise {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .tabular-specs {
+    font-variant-numeric: tabular-nums;
+  }
+}

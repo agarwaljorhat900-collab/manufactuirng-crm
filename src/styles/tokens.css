@@ -1,0 +1,41 @@
+:root {
+  --color-navy: 15 27 61;
+  --color-blue: 29 78 216;
+  --color-orange: 194 65 12;
+
+  --surface-primary: 248 250 252;
+  --surface-secondary: 248 250 252;
+  --surface-elevated: 255 255 255;
+
+  --text-primary: 15 23 42;
+  --text-secondary: 51 65 85;
+  --text-muted: 71 85 105;
+
+  --border-subtle: 203 213 225;
+  --border-strong: 148 163 184;
+
+  --grid-line: 29 78 216;
+  --glass-bg: 255 255 255;
+  --accent-glow: 29 78 216;
+}
+
+.dark {
+  --color-navy: 15 27 61;
+  --color-blue: 29 78 216;
+  --color-orange: 194 65 12;
+
+  --surface-primary: 248 250 252;
+  --surface-secondary: 248 250 252;
+  --surface-elevated: 255 255 255;
+
+  --text-primary: 15 23 42;
+  --text-secondary: 51 65 85;
+  --text-muted: 71 85 105;
+
+  --border-subtle: 203 213 225;
+  --border-strong: 148 163 184;
+
+  --grid-line: 29 78 216;
+  --glass-bg: 255 255 255;
+  --accent-glow: 29 78 216;
+}

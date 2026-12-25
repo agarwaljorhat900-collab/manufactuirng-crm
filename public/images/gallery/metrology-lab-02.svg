@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none">
+  <rect width="900" height="900" fill="#F5F7FA" />
+  <g stroke="#E2E8F0" stroke-width="1">
+    <path d="M0 150H900M0 300H900M0 450H900M0 600H900M0 750H900" />
+    <path d="M150 0V900M300 0V900M450 0V900M600 0V900M750 0V900" />
+  </g>
+  <rect x="210" y="210" width="480" height="480" rx="18" fill="#FFFFFF" stroke="#0057FF" stroke-width="2" />
+  <path d="M450 250V650M250 450H650" stroke="#00B8FF" stroke-width="1.5" />
+  <circle cx="450" cy="450" r="130" stroke="#0F172A" stroke-width="1.5" />
+  <circle cx="450" cy="450" r="24" fill="#22C55E" />
+  <text x="56" y="72" fill="#00B8FF" font-family="monospace" font-size="14" letter-spacing="3">LAB 02 // ZEISS CMM METROLOGY</text>
+</svg>

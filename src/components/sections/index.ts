@@ -1,0 +1,10 @@
+export { AboutSection } from './AboutSection';
+export { ContactSection } from './ContactSection';
+export { CtaBannerSection } from './CtaBannerSection';
+export { GallerySection } from './GallerySection';
+export { HeroSection } from './HeroSection';
+export { IndustriesSection } from './IndustriesSection';
+export { ManufacturingProcessSection } from './ManufacturingProcessSection';
+export { ProductsSection } from './ProductsSection';
+export { TestimonialsAndCasesSection } from './TestimonialsAndCasesSection';
+export { WhyChooseUsSection } from './WhyChooseUsSection';

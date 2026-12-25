@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" fill="none">
+  <rect width="900" height="1100" fill="#F5F7FA" />
+  <g stroke="#E2E8F0" stroke-width="1">
+    <path d="M0 180H900M0 360H900M0 540H900M0 720H900M0 900H900" />
+    <path d="M180 0V1100M360 0V1100M540 0V1100M720 0V1100" />
+  </g>
+  <rect x="160" y="210" width="580" height="680" rx="20" fill="#FFFFFF" stroke="#0057FF" stroke-width="2" />
+  <circle cx="450" cy="550" r="190" stroke="#00B8FF" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 8" />
+  <circle cx="450" cy="550" r="120" fill="#E2E8F0" stroke="#0F172A" stroke-width="2" />
+  <circle cx="450" cy="550" r="36" fill="#0057FF" />
+  <text x="56" y="72" fill="#00B8FF" font-family="monospace" font-size="14" letter-spacing="3">BAY 01 // 5-AXIS GANTRY MILL</text>
+</svg>

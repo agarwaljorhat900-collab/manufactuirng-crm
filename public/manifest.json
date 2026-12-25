@@ -1,0 +1,22 @@
+{
+  "name": "Vectra Precision",
+  "short_name": "Vectra",
+  "description": "Enterprise precision manufacturing, automated CNC production, and industrial engineering.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "16x16 32x32",
+      "type": "image/x-icon"
+    }
+  ]
+}

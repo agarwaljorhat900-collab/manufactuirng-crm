@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#FFFFFF" />
+  <g stroke="#E2E8F0" stroke-width="1">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200" />
+    <path d="M200 0V750M400 0V750M600 0V750M800 0V750M1000 0V750" />
+  </g>
+  <rect x="180" y="180" width="840" height="390" rx="16" fill="#FFFFFF" stroke="#0057FF" stroke-width="2" />
+  <rect x="240" y="240" width="220" height="270" rx="10" fill="#E2E8F0" stroke="#00B8FF" stroke-width="1.5" />
+  <rect x="490" y="240" width="220" height="270" rx="10" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5" />
+  <rect x="740" y="240" width="220" height="270" rx="10" fill="#E2E8F0" stroke="#00B8FF" stroke-width="1.5" />
+  <text x="56" y="72" fill="#00B8FF" font-family="monospace" font-size="14" letter-spacing="3">ZONE 05 // ISO CLASS 7 CLEANROOM PACKAGING</text>
+</svg>

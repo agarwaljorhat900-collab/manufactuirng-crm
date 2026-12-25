@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1050" fill="none">
+  <rect width="900" height="1050" fill="#F5F7FA" />
+  <g stroke="#E2E8F0" stroke-width="1">
+    <path d="M0 175H900M0 350H900M0 525H900M0 700H900M0 875H900" />
+    <path d="M180 0V1050M360 0V1050M540 0V1050M720 0V1050" />
+  </g>
+  <polygon points="450,180 690,320 690,620 450,760 210,620 210,320" fill="#FFFFFF" stroke="#0057FF" stroke-width="2" />
+  <circle cx="450" cy="470" r="140" fill="#E2E8F0" stroke="#0F172A" stroke-width="2" />
+  <circle cx="450" cy="470" r="42" fill="#0057FF" />
+  <text x="56" y="72" fill="#00B8FF" font-family="monospace" font-size="14" letter-spacing="3">CELL 11 // TITANIUM MILL-TURN CENTER</text>
+</svg>
